@@ -20,8 +20,7 @@ Solution:
 We introduce to you, our web application “Trial Connect” which aims to solve the problems by quickly matching the right patient to the right trial. It provides the interface between ClinicalTrials.gov, which is a database that stores the results after the trial completion and EMR(Electronic medical record) system is the systematized collection of patient and population electronically-stored health information in a digital format.
 
 Data sources:
-
-Athenahealth API - EHR API Integration
+NCI Clinical Trials Search API
 
 
 2. Travel Connect - A web application that keeps you connected to your social circle.
